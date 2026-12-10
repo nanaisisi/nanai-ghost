@@ -1,0 +1,3 @@
+type,ghost
+name,mock_nanai
+directory,mock_nanai

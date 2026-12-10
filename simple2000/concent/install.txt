@@ -1,0 +1,4 @@
+charset,UTF-8
+type,shell
+name,コンセント
+directory,simple2000_concent

@@ -1,0 +1,4 @@
+charset,UTF-8
+type,shell
+name,苗
+directory,simple2000_nae

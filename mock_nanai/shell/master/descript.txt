@@ -1,0 +1,6 @@
+// ƒVƒFƒ‹‚Ìİ’è
+charset,Shift_JIS
+type,shell
+name,master
+craftman,nanai-android-mascot
+craftmanw,nanai-android-mascot

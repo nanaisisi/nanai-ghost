@@ -1,0 +1,4 @@
+charset,UTF-8
+type,shell
+name,AI
+directory,simple2000_ai

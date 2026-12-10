@@ -1,0 +1,42 @@
+// シェルの動作設定
+charset,Shift_JIS
+
+descript
+{
+version,1
+}
+
+//------------------------------------------------------------------------------
+// 本体側（ちぇっか）サーフェス設定
+// 200x400 ロボットボディ
+surface0-2
+{
+collisionex0,head,rect,25,8,175,90
+collisionex1,face,rect,40,92,160,200
+collisionex2,body,rect,46,218,154,305
+}
+
+surface0
+{
+element0,base,surface0.png,0,0
+}
+
+surface1
+{
+element0,base,surface1.png,0,0
+}
+
+surface2
+{
+element0,base,surface2.png,0,0
+}
+
+//------------------------------------------------------------------------------
+// 相方側（てすた）サーフェス設定
+// 200x400 浮遊ドローンユニット
+surface10
+{
+element0,base,surface10.png,0,0
+collisionex0,head,rect,50,168,150,210
+collisionex1,body,rect,50,210,150,310
+}

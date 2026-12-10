@@ -1,0 +1,79 @@
+システムイベント用
+
+＊OnMouseDoubleClick
+＞（Ｒ３）（Ｒ４）つつかれ
+＞（Ｒ３）つつかれ
+（）
+
+＊OnMouseClick
+＞（Ｒ３）（Ｒ４）ころくり	（Ｒ５）＝＝２
+
+＊OnMouseWheel
+＞（Ｒ３）（Ｒ４）ころころ上方向	（Ｒ２）＞０
+＞（Ｒ３）（Ｒ４）ころころ下方向	（Ｒ２）＜０
+
+＊OnMinuteChange
+＞（現在時）時	（現在分）＝＝０
+
+＊OnWindowStateRestore
+：（0）最小化から戻りました。
+
+＊OnShellChanging
+：（0）シェルを「（Ｒ０）」へ切り替えます。
+＊OnShellChanged
+：（1）シェルを「（Ｒ０）」に切り替えました。
+
+＊OnInstallBegin
+：（0）インストール対象を確認しています。
+＊OnInstallComplete
+＞（Ｒ１）をインストール
+：（1）（Ｒ１）のインストールが完了しました。
+＊OnInstallFailure
+：（2）インストールに失敗したようです。
+＊OnInstallRefuse
+：（2）このファイルは別の対象向けのようです。
+
+＊OnUpdatedataCreating
+：（0）アップデートファイルを作成しています。
+＊OnUpdatedataCreated
+：（1）アップデートファイルの作成が完了しました。
+＊OnNarCreating
+：（0）NAR アーカイブを作成しています。
+＊OnNarCreated
+：（1）NAR アーカイブの作成が完了しました。
+
+＊OnChoiceTimeout
+：（0）選択が時間切れになりました。
+＊OnChoiceSelect
+＞（Ｒ０）
+：（2）選択肢「（Ｒ０）」の移動先が見つかりません。
+
+＊OnNetworkHeavy
+：（2）ネットワークの応答が少し重たいようです。
+
+＊OnSSTPBreak
+：（2）……！？
+
+＊OnKeyPress
+＞（Ｒ０）が押された
+
+＊rが押された
+＄辞書リロード	実行
+
+＊tが押された
+（）
+
+＊OnUserInput
+＞（Ｒ０）を空打ちされた	（is_empty（バイト値,1）（Ｒ１））
+＄（Ｒ０）	（Ｒ１）
+＞（Ｒ０）を教えてもらった
+
+＊OnUserInputCancel
+＞（Ｒ０）を空打ちされた	（compare,（Ｒ１）,close）
+
+＊OnSatoriLoad
+＄文「＊」の重複回避	有効、起動中
+＄単語群「＊」の重複回避	有効、トーク中
+
+＊OnSatoriUnload
+＄トーク予約のキャンセル	＊

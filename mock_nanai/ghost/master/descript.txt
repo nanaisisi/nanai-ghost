@@ -1,0 +1,9 @@
+charset,Shift_JIS
+type,ghost
+name,mock_nanai
+craftman,nanai-android-mascot
+craftmanw,nanai-android-mascot
+sakura.name,‚¿‚¥‚Á‚©
+kero.name,‚Ä‚·‚½
+shiori,satori.dll
+seriko.alignmenttodesktop,bottom
