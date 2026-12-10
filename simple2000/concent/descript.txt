@@ -5,3 +5,26 @@ craftman,nanai-ghost
 craftmanw,nanai-ghost
 seriko.use_self_alpha,1
 seriko.alignmenttodesktop,bottom
+
+sakura.bindgroup0.name,土台・タップ,2口コンセント（アース非対応）
+sakura.bindgroup0.default,1
+sakura.bindgroup1.name,土台・タップ,2口コンセント（アース対応）
+sakura.bindgroup2.name,土台・タップ,3口タップ（アース非対応）
+sakura.bindgroup3.name,土台・タップ,3口タップ（アース対応）
+sakura.bindgroup4.name,土台・タップ,6口棒タップ（アース非対応）
+sakura.bindgroup5.name,土台・タップ,6口棒タップ（アース対応）
+
+sakura.bindgroup10.name,上口・ACアダプタ,ストレートプラグ
+sakura.bindgroup10.default,1
+sakura.bindgroup11.name,上口・ACアダプタ,L字スイングプラグ
+sakura.bindgroup12.name,上口・ACアダプタ,大型縦長ACアダプタ（黒ブロック）
+sakura.bindgroup13.name,上口・ACアダプタ,横長レンガ型ACアダプタ
+sakura.bindgroup14.name,上口・ACアダプタ,小型GaN USB-PD充電器
+sakura.bindgroup15.name,上口・ACアダプタ,3Pプラグ＋2P変換（アース線）
+sakura.bindgroup16.name,上口・ACアダプタ,安全キャップ
+
+sakura.bindgroup20.name,下口・ACアダプタ,ストレートプラグ
+sakura.bindgroup21.name,下口・ACアダプタ,L字スイングプラグ
+sakura.bindgroup22.name,下口・ACアダプタ,大型縦長ACアダプタ（黒ブロック）
+sakura.bindgroup23.name,下口・ACアダプタ,小型GaN USB-PD充電器
+sakura.bindgroup24.name,下口・ACアダプタ,安全キャップ

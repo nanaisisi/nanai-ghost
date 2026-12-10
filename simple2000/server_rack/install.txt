@@ -1,0 +1,4 @@
+charset,UTF-8
+type,shell
+name,サーバーラック（16U）
+directory,simple2000_server_rack

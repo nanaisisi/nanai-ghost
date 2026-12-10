@@ -5,3 +5,9 @@ craftman,nanai-ghost
 craftmanw,nanai-ghost
 seriko.use_self_alpha,1
 seriko.alignmenttodesktop,bottom
+
+sakura.bindgroup0.name,筐体,レトロCRT（グリーン）
+sakura.bindgroup0.default,1
+sakura.bindgroup1.name,筐体,レトロCRT（アンバー）
+sakura.bindgroup2.name,筐体,モダンフラット端末
+sakura.bindgroup3.name,筐体,テレタイプ（紙ロール）

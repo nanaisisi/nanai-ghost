@@ -1,7 +1,39 @@
 charset,UTF-8
 type,shell
-name,PC
+name,デスクトップPC（UOS）
 craftman,nanai-ghost
 craftmanw,nanai-ghost
 seriko.use_self_alpha,1
 seriko.alignmenttodesktop,bottom
+
+sakura.bindgroup0.name,ケース構造・色,ミドル・ピラーレス（真っ黒スチール）
+sakura.bindgroup0.default,1
+sakura.bindgroup1.name,ケース構造・色,ミドル・ピラーレス（ホワイト）
+sakura.bindgroup2.name,ケース構造・色,ミドル・通常ガラス（木目調パネル）
+sakura.bindgroup3.name,ケース構造・色,フルタワー・ピラーレス（真っ黒スチール）
+sakura.bindgroup4.name,ケース構造・色,ミニタワー・ソリッド（レトロベージュ）
+sakura.bindgroup5.name,ケース構造・色,SFFキューブ（パステルミント）
+sakura.bindgroup6.name,ケース構造・色,SFFキューブ（パステルピンク）
+sakura.bindgroup7.name,ケース構造・色,オープンフレーム（パステルブルー）
+
+sakura.bindgroup10.name,マザーボード・ファン,ATX＋120mmファン×3
+sakura.bindgroup10.default,1
+sakura.bindgroup11.name,マザーボード・ファン,E-ATX＋140mmファン×3
+sakura.bindgroup12.name,マザーボード・ファン,Micro-ATX＋120mmファン×2
+sakura.bindgroup13.name,マザーボード・ファン,Mini-ITX＋92mm薄型ファン
+
+sakura.bindgroup20.name,GPU・グラボカラー,3連ハイエンド（黒×緑アクセント）
+sakura.bindgroup20.default,1
+sakura.bindgroup21.name,GPU・グラボカラー,3連ハイエンド（黒×赤アクセント）
+sakura.bindgroup22.name,GPU・グラボカラー,2連ミドル（黒×青アクセント）
+sakura.bindgroup23.name,GPU・グラボカラー,3連ハイエンド（白×緑アクセント）
+sakura.bindgroup24.name,GPU・グラボカラー,2連ミドル（シルバー×赤アクセント）
+sakura.bindgroup25.name,GPU・グラボカラー,1連ショート（パステル×青アクセント）
+sakura.bindgroup26.name,GPU・グラボカラー,ブロワー型（黒×緑アクセント）
+
+sakura.bindgroup30.name,PCIe拡張カード,サウンドカード
+sakura.bindgroup31.name,PCIe拡張カード,10GbE / Wi-Fi NIC
+sakura.bindgroup31.default,1
+sakura.bindgroup32.name,PCIe拡張カード,キャプチャカード
+sakura.bindgroup33.name,PCIe拡張カード,RAID / M.2 拡張カード
+sakura.bindgroup34.name,PCIe拡張カード,USB 増設カード

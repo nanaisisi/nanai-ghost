@@ -1,14 +1,13 @@
 charset,UTF-8
 version,1
 
-group,本体基本
+group,コマンド・画面状態
 {
-0,通常
-1,笑顔
-2,驚き
-}
-
-group,相方基本
-{
-10,通常
+0,待機（カーソル）
+1,help コマンド（必須）
+2,標準コマンド（cd / ls / grep）
+3,新コマンド（zoxide / eza / bat）
+4,検索・対話（rg / fd / fzf）
+5,監視・分割（btop / tmux）
+6,エラー終了（非ゼロ終了）
 }

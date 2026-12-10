@@ -1,6 +1,6 @@
 charset,UTF-8
 type,shell
-name,苗
+name,苗（植木鉢の燕麦）
 craftman,nanai-ghost
 craftmanw,nanai-ghost
 seriko.use_self_alpha,1

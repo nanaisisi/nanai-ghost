@@ -1,0 +1,36 @@
+charset,UTF-8
+type,shell
+name,サーバーラック（16U）
+craftman,nanai-ghost
+craftmanw,nanai-ghost
+seriko.use_self_alpha,1
+seriko.alignmenttodesktop,bottom
+
+sakura.bindgroup0.name,ラック外装,16U ブラックフレーム
+sakura.bindgroup0.default,1
+sakura.bindgroup1.name,ラック外装,16U ホワイトフレーム
+sakura.bindgroup2.name,ラック外装,16U パステルミントフレーム
+
+sakura.bindgroup10.name,U1-U2（上段）,1Uスイッチ＋1Uパッチパネル
+sakura.bindgroup10.default,1
+sakura.bindgroup11.name,U1-U2（上段）,1Uスイッチ＋1U PDU
+sakura.bindgroup12.name,U1-U2（上段）,2U KVMコンソール
+sakura.bindgroup13.name,U1-U2（上段）,ブランクパネル（空き）
+
+sakura.bindgroup20.name,U3-U6（コンピュート）,1U×2＋2U冗長電源サーバー
+sakura.bindgroup20.default,1
+sakura.bindgroup21.name,U3-U6（コンピュート）,4U 大型GPUサーバー
+sakura.bindgroup22.name,U3-U6（コンピュート）,2U汎用サーバー×2
+sakura.bindgroup23.name,U3-U6（コンピュート）,ブランクパネル（空き）
+
+sakura.bindgroup30.name,U7-U12（ストレージ・増設）,4U JBOD＋2U NAS
+sakura.bindgroup30.default,1
+sakura.bindgroup31.name,U7-U12（ストレージ・増設）,3U ストレージ×2
+sakura.bindgroup32.name,U7-U12（ストレージ・増設）,2U サーバー×3
+sakura.bindgroup33.name,U7-U12（ストレージ・増設）,ブランクパネル（空き）
+
+sakura.bindgroup40.name,U13-U16（電源・UPS）,4U 大型UPS＋バッテリーパック
+sakura.bindgroup40.default,1
+sakura.bindgroup41.name,U13-U16（電源・UPS）,1U PDU＋空き＋2U 小型UPS
+sakura.bindgroup42.name,U13-U16（電源・UPS）,1U PDU＋3U 冗長UPS
+sakura.bindgroup43.name,U13-U16（電源・UPS）,ブランクパネル（空き）
