@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+jobs:
+  check:
+    name: dictionary check
+    runs-on: windows-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: get ukagaka-developer
+        shell: pwsh
+        run: git clone --depth 1 https://github.com/ukatech/ukagaka-developer.git "$env:RUNNER_TEMP/ukagaka-developer"
+
+      - name: install satori.dll
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $scriptsDir = "$env:RUNNER_TEMP/ukagaka-developer/skills/ukagaka-developer/scripts"
+          $ghosts = @(Get-ChildItem -Path $env:GITHUB_WORKSPACE -Recurse -Filter "descript.txt" |
+            Where-Object { $_.FullName -match '[\\/]ghost[\\/]master[\\/]descript\.txt$' } |
+            ForEach-Object { Split-Path (Split-Path (Split-Path $_.FullName -Parent) -Parent) -Parent } |
+            Sort-Object -Unique)
+
+          if ($ghosts.Count -eq 0) {
+            Write-Host "No ghosts found."
+            exit 0
+          }
+
+          $firstGhost = $ghosts[0]
+          Write-Host "Fetching satori.dll via $firstGhost"
+          & "$scriptsDir/update-shiori.ps1" -Force -SkipCheck -GhostRoot $firstGhost
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+          $sourceDll = Join-Path $firstGhost "ghost/master/satori.dll"
+          foreach ($ghost in $ghosts | Select-Object -Skip 1) {
+            $destDll = Join-Path $ghost "ghost/master/satori.dll"
+            Write-Host "Copying satori.dll to $ghost"
+            Copy-Item -LiteralPath $sourceDll -Destination $destDll -Force
+          }
+
+      - name: dictionary check
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $scriptsDir = "$env:RUNNER_TEMP/ukagaka-developer/skills/ukagaka-developer/scripts"
+          $ghosts = @(Get-ChildItem -Path $env:GITHUB_WORKSPACE -Recurse -Filter "descript.txt" |
+            Where-Object { $_.FullName -match '[\\/]ghost[\\/]master[\\/]descript\.txt$' } |
+            ForEach-Object { Split-Path (Split-Path (Split-Path $_.FullName -Parent) -Parent) -Parent } |
+            Sort-Object -Unique)
+
+          $failed = $false
+          foreach ($ghost in $ghosts) {
+            Write-Host "=== Checking $ghost ==="
+            & "$scriptsDir/check-dic.ps1" -Ci -GhostRoot $ghost
+            if ($LASTEXITCODE -ne 0) {
+              $failed = $true
+            }
+          }
+          if ($failed) { exit 1 }
