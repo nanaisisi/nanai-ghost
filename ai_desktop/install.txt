@@ -1,4 +1,4 @@
 charset,UTF-8
-type,shell
+type,ghost
 name,AI
 directory,simple2000_ai

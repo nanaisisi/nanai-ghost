@@ -1,0 +1,7 @@
+charset,UTF-8
+type,ghost
+name,デスクトップPC（UOS）
+craftman,nanai-ghost
+craftmanw,nanai-ghost
+sakura.name,デスクトップPC
+shiori,satori.dll

@@ -1,4 +1,4 @@
 charset,UTF-8
-type,shell
+type,ghost
 name,デスクトップPC（UOS）
 directory,simple2000_pc

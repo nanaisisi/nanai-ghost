@@ -1,0 +1,7 @@
+charset,UTF-8
+type,ghost
+name,コンセント
+craftman,nanai-ghost
+craftmanw,nanai-ghost
+sakura.name,コンセント
+shiori,satori.dll

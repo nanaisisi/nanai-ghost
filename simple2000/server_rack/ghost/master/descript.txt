@@ -1,0 +1,7 @@
+charset,UTF-8
+type,ghost
+name,サーバーラック（16U）
+craftman,nanai-ghost
+craftmanw,nanai-ghost
+sakura.name,サーバーラック
+shiori,satori.dll

@@ -1,0 +1,8 @@
+charset,UTF-8
+type,ghost
+name,AI
+craftman,nanai-ghost
+craftmanw,nanai-ghost
+sakura.name,AI
+kero.name,相方
+shiori,satori.dll

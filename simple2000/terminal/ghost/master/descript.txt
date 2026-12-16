@@ -1,0 +1,7 @@
+charset,UTF-8
+type,ghost
+name,ターミナル
+craftman,nanai-ghost
+craftmanw,nanai-ghost
+sakura.name,ターミナル
+shiori,satori.dll
