@@ -1,4 +1,4 @@
 charset,UTF-8
 type,ghost
-name,AI
-directory,simple2000_ai
+name,AIナナイ
+directory,nanai_ai_desktop

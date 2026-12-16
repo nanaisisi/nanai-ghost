@@ -1,6 +1,6 @@
 charset,UTF-8
 type,ghost
-name,コンセント
+name,SIMPLE2000コンセント
 craftman,nanai-ghost
 craftmanw,nanai-ghost
 sakura.name,コンセント

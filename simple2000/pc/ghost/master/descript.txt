@@ -1,6 +1,6 @@
 charset,UTF-8
 type,ghost
-name,デスクトップPC（UOS）
+name,SIMPLE2000デスクトップPC
 craftman,nanai-ghost
 craftmanw,nanai-ghost
 sakura.name,デスクトップPC

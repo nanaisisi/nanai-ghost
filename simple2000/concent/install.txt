@@ -1,4 +1,4 @@
 charset,UTF-8
 type,ghost
-name,コンセント
-directory,simple2000_concent
+name,SIMPLE2000コンセント
+directory,nanai_simple2000_concent

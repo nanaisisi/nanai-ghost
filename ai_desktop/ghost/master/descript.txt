@@ -1,6 +1,6 @@
 charset,UTF-8
 type,ghost
-name,AI
+name,AIナナイ
 craftman,nanai-ghost
 craftmanw,nanai-ghost
 sakura.name,AI

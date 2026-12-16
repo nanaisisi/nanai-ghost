@@ -1,4 +1,4 @@
 charset,UTF-8
 type,ghost
-name,苗（植木鉢の燕麦）
-directory,simple2000_nae
+name,SIMPLE2000植木鉢の燕麦
+directory,nanai_simple2000_nae

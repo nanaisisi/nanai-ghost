@@ -1,6 +1,6 @@
 charset,UTF-8
 type,ghost
-name,苗（植木鉢の燕麦）
+name,SIMPLE2000植木鉢の燕麦
 craftman,nanai-ghost
 craftmanw,nanai-ghost
 sakura.name,燕麦

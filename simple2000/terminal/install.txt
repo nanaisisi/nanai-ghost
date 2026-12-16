@@ -1,4 +1,4 @@
 charset,UTF-8
 type,ghost
-name,ターミナル
-directory,simple2000_terminal
+name,SIMPLE2000ターミナル
+directory,nanai_simple2000_terminal

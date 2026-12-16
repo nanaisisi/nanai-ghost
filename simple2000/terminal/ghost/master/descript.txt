@@ -1,6 +1,6 @@
 charset,UTF-8
 type,ghost
-name,ターミナル
+name,SIMPLE2000ターミナル
 craftman,nanai-ghost
 craftmanw,nanai-ghost
 sakura.name,ターミナル

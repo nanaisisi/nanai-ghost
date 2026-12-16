@@ -1,4 +1,4 @@
 charset,UTF-8
 type,ghost
-name,デスクトップPC（UOS）
-directory,simple2000_pc
+name,SIMPLE2000デスクトップPC
+directory,nanai_simple2000_pc
