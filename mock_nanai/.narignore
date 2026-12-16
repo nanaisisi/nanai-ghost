@@ -40,3 +40,6 @@ satori_savebackup.sat
 
 # balloon images of sstp.ps1 -Balloon, left only when the script was stopped midway
 /ghost/master/devkit-balloon-*/
+
+# SVG source files (PNGs are built from these)
+*.svg

@@ -1,0 +1,3 @@
+# SVG source files (PNGs are built from these)
+*.svg
+build_png.ps1
