@@ -8,7 +8,7 @@ version,1
 // -----------------------------------------------------------------------------
 // 苗（植木鉢の燕麦） \0 単体構成（320x440）
 // -----------------------------------------------------------------------------
-surface0-12
+surface0-11
 {
 collisionex0,plant,rect,40,20,280,260
 collisionex1,pot,rect,75,250,245,425
@@ -77,11 +77,6 @@ element0,base,surface10.png,0,0
 surface11
 {
 element0,base,surface11.png,0,0
-}
-
-surface12
-{
-element0,base,surface12.png,0,0
 }
 
 surface100
