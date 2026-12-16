@@ -8,15 +8,15 @@ version,1
 // -----------------------------------------------------------------------------
 // 苗（植木鉢の燕麦） \0 単体構成（320x440）
 // -----------------------------------------------------------------------------
-surface0-7
+surface0-12
 {
-collisionex0,plant,rect,45,30,275,260
-collisionex1,pot,rect,60,255,260,420
+collisionex0,plant,rect,40,20,280,260
+collisionex1,pot,rect,75,250,245,425
 }
 
 surface100-103
 {
-collisionex0,main,rect,30,40,290,420
+collisionex0,main,rect,30,40,290,425
 }
 
 surface0
@@ -57,6 +57,31 @@ element0,base,surface6.png,0,0
 surface7
 {
 element0,base,surface7.png,0,0
+}
+
+surface8
+{
+element0,base,surface8.png,0,0
+}
+
+surface9
+{
+element0,base,surface9.png,0,0
+}
+
+surface10
+{
+element0,base,surface10.png,0,0
+}
+
+surface11
+{
+element0,base,surface11.png,0,0
+}
+
+surface12
+{
+element0,base,surface12.png,0,0
 }
 
 surface100
