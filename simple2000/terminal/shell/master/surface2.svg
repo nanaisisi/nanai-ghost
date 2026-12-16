@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" width="320" height="440">
+  <g font-family="'Consolas', 'Courier New', monospace" font-size="11" xml:space="preserve">
+    <text x="54" y="106" fill="#6ee7b7" font-weight="bold">$ cd ~/ghost &amp;&amp; ls -la</text>
+    <text x="54" y="126" fill="#7dd3fc">drwxr-xr-x  nae/</text>
+    <text x="54" y="143" fill="#7dd3fc">drwxr-xr-x  concent/</text>
+    <text x="54" y="160" fill="#e2e8f0">-rw-r--r--  descript.txt</text>
+    <text x="54" y="182" fill="#6ee7b7" font-weight="bold">$ grep "name" descript.txt</text>
+    <text x="54" y="200" fill="#fde047">name,terminal</text>
+    <text x="54" y="222" fill="#6ee7b7" font-weight="bold">$ _</text>
+  </g>
+</svg>

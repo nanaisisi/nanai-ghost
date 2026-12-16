@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" width="320" height="440">
+  <g font-family="'Consolas', 'Courier New', monospace" font-size="11" xml:space="preserve">
+    <text x="54" y="106" fill="#7dd3fc">~&gt; z nanai &amp;&amp; eza --tree</text>
+    <text x="54" y="124" fill="#fde047">.-- simple2000</text>
+    <text x="54" y="141" fill="#6ee7b7">|   +-- nae/</text>
+    <text x="54" y="158" fill="#6ee7b7">|   `-- terminal/</text>
+    <text x="54" y="180" fill="#c084fc" font-weight="bold">~&gt; bat -n descript.txt</text>
+    <text x="64" y="198" fill="#e2e8f0">1 | charset,UTF-8</text>
+    <text x="64" y="214" fill="#e2e8f0">2 | type,shell</text>
+    <text x="64" y="230" fill="#fde047">3 | name,terminal</text>
+  </g>
+</svg>

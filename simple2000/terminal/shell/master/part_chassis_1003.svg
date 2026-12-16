@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" width="320" height="440">
+  <!-- ロール紙 -->
+  <rect x="48" y="34" width="224" height="224" rx="4" fill="#f8f4e8" stroke="#373a40" stroke-width="2.5" />
+
+  <!-- 本体 -->
+  <rect x="26" y="248" width="268" height="148" rx="12" fill="#c4bcaa" stroke="#373a40" stroke-width="2.5" />
+
+  <!-- 紙挿入口スロット -->
+  <rect x="40" y="256" width="240" height="18" rx="4" fill="#22262e" stroke="#373a40" stroke-width="2" />
+
+  <!-- タイプライターキー (3行 x 10列) -->
+  <g fill="#161920">
+    <!-- 1行目 -->
+    <circle cx="56" cy="302" r="8" />
+    <circle cx="78" cy="302" r="8" />
+    <circle cx="100" cy="302" r="8" />
+    <circle cx="122" cy="302" r="8" />
+    <circle cx="144" cy="302" r="8" />
+    <circle cx="166" cy="302" r="8" />
+    <circle cx="188" cy="302" r="8" />
+    <circle cx="210" cy="302" r="8" />
+    <circle cx="232" cy="302" r="8" />
+    <circle cx="254" cy="302" r="8" />
+    <!-- 2行目 -->
+    <circle cx="60" cy="326" r="8" />
+    <circle cx="82" cy="326" r="8" />
+    <circle cx="104" cy="326" r="8" />
+    <circle cx="126" cy="326" r="8" />
+    <circle cx="148" cy="326" r="8" />
+    <circle cx="170" cy="326" r="8" />
+    <circle cx="192" cy="326" r="8" />
+    <circle cx="214" cy="326" r="8" />
+    <circle cx="236" cy="326" r="8" />
+    <circle cx="258" cy="326" r="8" />
+    <!-- 3行目 -->
+    <circle cx="64" cy="350" r="8" />
+    <circle cx="86" cy="350" r="8" />
+    <circle cx="108" cy="350" r="8" />
+    <circle cx="130" cy="350" r="8" />
+    <circle cx="152" cy="350" r="8" />
+    <circle cx="174" cy="350" r="8" />
+    <circle cx="196" cy="350" r="8" />
+    <circle cx="218" cy="350" r="8" />
+    <circle cx="240" cy="350" r="8" />
+    <circle cx="262" cy="350" r="8" />
+  </g>
+</svg>

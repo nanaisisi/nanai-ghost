@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" width="320" height="440">
+  <g font-family="'Consolas', 'Courier New', monospace" font-size="11">
+    <text x="54" y="106" fill="#e2e8f0">$ ./deploy.sh</text>
+    <text x="54" y="128" fill="#f87171" font-weight="bold">ERR: permission denied</text>
+    <text x="54" y="148" fill="#fde047">exit status: 126</text>
+    <text x="54" y="174" fill="#7dd3fc">hint: run `help` or</text>
+    <text x="54" y="194" fill="#7dd3fc">check balloon menu.</text>
+    <text x="54" y="222" fill="#f87171" font-weight="bold">[126] $ _</text>
+  </g>
+</svg>
