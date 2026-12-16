@@ -4,3 +4,4 @@ type,shell
 name,master
 craftman,nanai-android-mascot
 craftmanw,nanai-android-mascot
+seriko.use_self_alpha,1

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" width="200" height="400">
+  <title>ai_desktop マスターシェル</title>
+  <defs>
+    <!-- 共通ロボットボディ（ちぇっか / ai_desktop） -->
+    <g id="robot_body">
+      <!-- アンテナ -->
+      <rect x="97" y="37" width="6" height="25" rx="3" fill="#A78BFA" />
+      <ellipse cx="100" cy="27" rx="28" ry="10" fill="none" stroke="#A78BFA" stroke-width="4" />
+
+      <!-- 両腕 -->
+      <rect x="13" y="170" width="14" height="80" rx="7" fill="#A78BFA" />
+      <rect x="173" y="170" width="14" height="80" rx="7" fill="#A78BFA" />
+
+      <!-- 両脚 -->
+      <rect x="55" y="330" width="26" height="40" rx="8" fill="#312E81" />
+      <rect x="119" y="330" width="26" height="40" rx="8" fill="#312E81" />
+
+      <!-- メインボディ -->
+      <rect x="27" y="61" width="146" height="270" rx="20" fill="#1E1B4B" stroke="#A78BFA" stroke-width="4" />
+
+      <!-- 顔ディスプレイ -->
+      <rect x="40" y="92" width="120" height="108" rx="14" fill="#0F0C29" stroke="#C084FC" stroke-width="3" />
+
+      <!-- 胸部 AI CORE パネル -->
+      <rect x="46" y="218" width="108" height="64" rx="12" fill="#0F0C29" />
+      <text x="100" y="238" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="1" fill="#38BDF8">AI CORE</text>
+      <circle cx="69" cy="257" r="6" fill="#A78BFA" />
+      <circle cx="100" cy="257" r="6" fill="#38BDF8" />
+      <circle cx="131" cy="257" r="6" fill="#A78BFA" />
+    </g>
+  </defs>
+
+  <!-- 0: 通常 -->
+  <g id="surface0">
+    <use href="#robot_body" />
+    <circle cx="76" cy="144" r="9" fill="#C084FC" />
+    <circle cx="74" cy="141" r="3" fill="#FFFFFF" />
+    <circle cx="124" cy="144" r="9" fill="#C084FC" />
+    <circle cx="122" cy="141" r="3" fill="#FFFFFF" />
+    <ellipse cx="63" cy="164" rx="7" ry="4" fill="#B0548C" />
+    <ellipse cx="137" cy="164" rx="7" ry="4" fill="#B0548C" />
+    <rect x="93" y="162" width="14" height="3" rx="1.5" fill="#C084FC" />
+  </g>
+
+  <!-- 1: 笑顔 -->
+  <g id="surface1">
+    <use href="#robot_body" />
+    <path d="M 65 144 A 11 10 0 0 1 87 144" fill="none" stroke="#C084FC" stroke-width="4" stroke-linecap="round" />
+    <path d="M 113 144 A 11 10 0 0 1 135 144" fill="none" stroke="#C084FC" stroke-width="4" stroke-linecap="round" />
+    <ellipse cx="63" cy="164" rx="7" ry="4" fill="#B0548C" />
+    <ellipse cx="137" cy="164" rx="7" ry="4" fill="#B0548C" />
+    <path d="M 91 160 A 9 7 0 0 0 109 160" fill="none" stroke="#C084FC" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+
+  <!-- 2: 驚き -->
+  <g id="surface2">
+    <use href="#robot_body" />
+    <circle cx="76" cy="142" r="9" fill="none" stroke="#FCD34D" stroke-width="5" />
+    <circle cx="124" cy="142" r="9" fill="none" stroke="#FCD34D" stroke-width="5" />
+    <ellipse cx="100" cy="165" rx="6" ry="8" fill="#FCD34D" />
+  </g>
+
+  <!-- 10: 相方ドローン -->
+  <g id="surface10">
+    <circle cx="100" cy="230" r="45" fill="#1E1B4B" stroke="#C084FC" stroke-width="4" />
+    <circle cx="100" cy="230" r="15" fill="#38BDF8" />
+  </g>
+</svg>

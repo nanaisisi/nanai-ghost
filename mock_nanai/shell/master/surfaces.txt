@@ -9,7 +9,7 @@ version,1
 //------------------------------------------------------------------------------
 // 本体側（ちぇっか）サーフェス設定
 // 200x400 ロボットボディ
-surface0-2
+surface0-6
 {
 collisionex0,head,rect,25,8,175,90
 collisionex1,face,rect,40,92,160,200
@@ -19,6 +19,9 @@ collisionex2,body,rect,46,218,154,305
 surface0
 {
 element0,base,surface0.png,0,0
+animation0.interval,random,4
+animation0.pattern0,base,6,120,0,0
+animation0.pattern1,base,0,0,0,0
 }
 
 surface1
@@ -31,12 +34,51 @@ surface2
 element0,base,surface2.png,0,0
 }
 
+surface3
+{
+element0,base,surface3.png,0,0
+}
+
+surface4
+{
+element0,base,surface4.png,0,0
+}
+
+surface5
+{
+element0,base,surface5.png,0,0
+}
+
+surface6
+{
+element0,base,surface6.png,0,0
+}
+
 //------------------------------------------------------------------------------
 // 相方側（てすた）サーフェス設定
 // 200x400 浮遊ドローンユニット
+surface10-13
+{
+collisionex0,head,rect,50,168,150,210
+collisionex1,body,rect,50,210,150,310
+}
+
 surface10
 {
 element0,base,surface10.png,0,0
-collisionex0,head,rect,50,168,150,210
-collisionex1,body,rect,50,210,150,310
+}
+
+surface11
+{
+element0,base,surface11.png,0,0
+}
+
+surface12
+{
+element0,base,surface12.png,0,0
+}
+
+surface13
+{
+element0,base,surface13.png,0,0
 }
