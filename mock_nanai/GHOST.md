@@ -14,8 +14,11 @@
 
 ## ライセンス
 
-- `satori.dll`: `satori_license.txt` の条件（再配布・改変は自由。ライセンス文書を同梱する）
-- 辞書・シェル: `nanai-android-mascot` リポジトリのライセンスに準拠
+- `satori.dll`: 同梱の `ghost/master/satori_license.txt`（[ukatech/satoriya-shiori](https://github.com/ukatech/satoriya-shiori) — **BSD 2-Clause License**、Copyright (c) 2001-2005, Kusigahama Yagi. / Copyright (c) 2006-, SEIBIHAN.）の条件に従う。`satori.dll` を含めて再配布する際は `satori_license.txt` を必ず同梱する。
+- オリジナル辞書・シェル・設定ファイル: デュアルライセンス（[MIT License](../LICENSE-MIT) / [Apache License, Version 2.0](../LICENSE-APACHE)）。
+- 参照仕様・公式マニュアル:
+  - UKADOC（[ukadoc-spec](https://ukatech.shillest.net/ukadoc-spec/) / [ukadoc-ssp](https://ukatech.shillest.net/ukadoc-ssp/)）— 原著作者クレジット: **UKADOC project**（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)）
+  - 里々マニュアル（[ukatech/satori-docs](https://github.com/ukatech/satori-docs)）— BSD 2-Clause License
 
 ## 辞書の構成
 
